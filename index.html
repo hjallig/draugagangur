@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="is">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Draugagangur</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #2a2a2a;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            font-family: Arial, sans-serif;
+        }
+        
+        #gameContainer {
+            position: relative;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+        }
+        
+        canvas {
+            background-color: #1a1a1a;
+            display: block;
+        }
+        
+        #info {
+            position: absolute;
+            bottom: 10px;
+            left: 50%;
+            transform: translateX(-50%);
+            color: white;
+            font-size: 14px;
+            background: rgba(0, 0, 0, 0.7);
+            padding: 10px 20px;
+            border-radius: 5px;
+            text-align: center;
+        }
+        
+        h1 {
+            color: #ffd700;
+            font-size: 48px;
+            margin: 20px 0 10px 0;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+        }
+        
+        .instructions {
+            color: #ccc;
+            font-size: 16px;
+            margin-bottom: 20px;
+            text-align: center;
+            background: rgba(0, 0, 0, 0.5);
+            padding: 15px 30px;
+            border-radius: 10px;
+            max-width: 600px;
+        }
+        
+        .instructions strong {
+            color: #ffd700;
+        }
+    </style>
+</head>
+<body>
+    <h1>DRAUGAGANGUR</h1>
+    <div class="instructions">
+        <strong>Markmið:</strong> Finndu falda styttuna á kortinu og skjóttu í hana til að vekja bossinn. 
+        Sigraðu bossinn til að klára borðið!
+    </div>
+    <div id="gameContainer">
+        <canvas id="gameCanvas"></canvas>
+    </div>
+    <div id="info">
+        <p>WASD: Hreyfa þig | Örvatakkar: Skjóta</p>
+    </div>
+    
+    <script src="player-sprite.js"></script>
+    <script src="stone-sprite.js"></script>
+    <script src="powerup-sprite.js"></script>
+    <script src="ghost-sprite.js"></script>
+    <script src="crown-sprite.js"></script>
+    <script src="statue-sprite.js"></script>
+    <script src="boss-sprite.js"></script>
+    <script src="game.js"></script>
+</body>
+</html>
